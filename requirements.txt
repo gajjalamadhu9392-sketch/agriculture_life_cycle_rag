@@ -1,0 +1,7 @@
+google-genai
+streamlit
+faiss-cpu==1.16.1
+numpy
+python-dotenv
+pypdf
+streamlit
